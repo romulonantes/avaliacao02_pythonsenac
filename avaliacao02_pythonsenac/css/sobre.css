@@ -1,0 +1,14 @@
+.sobre{
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.youtube-sobrenos{
+    margin-top: 30px;
+}
+
+.youtube-sobrenos iframe{
+    border-radius: 15px;
+    border: 2px solid #00ccff;
+    box-shadow: 0 0 25px rgba(0,204,255,0.4);
+}

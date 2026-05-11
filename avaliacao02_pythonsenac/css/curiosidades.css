@@ -1,0 +1,39 @@
+.itens_curiosidades{
+    margin: 30px 0;
+    text-align: center;
+}
+
+.itens_curiosidades li{
+    display: inline-block;
+    width: 22%;
+    margin: 1%;
+    vertical-align: top;
+    background: rgba(255,255,255,0.05);
+    border: 2px solid #1e90ff;
+    border-radius: 15px;
+    padding: 20px;
+    transition: 0.3s;
+}
+
+.itens_curiosidades li:hover{
+    transform: translateY(-8px);
+    box-shadow: 0 0 20px rgba(0,204,255,0.5);
+    border-color: #00ccff;
+}
+
+.itens_curiosidades h2{
+    color: #00ccff;
+    margin-bottom: 15px;
+    font-family: 'Orbitron', sans-serif;
+}
+
+.itens_curiosidades img{
+    width: 100%;
+    border-radius: 10px;
+    margin-bottom: 15px;
+}
+
+.itens_curiosidades p{
+    text-align: justify;
+    line-height: 1.6;
+}

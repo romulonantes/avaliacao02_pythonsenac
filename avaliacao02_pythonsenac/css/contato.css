@@ -1,0 +1,74 @@
+.divform{
+    width: 700px;
+    margin: auto;
+    background: rgba(255,255,255,0.05);
+    padding: 30px;
+    border-radius: 15px;
+    border: 1px solid #00ccff;
+}
+
+.divform fieldset{
+    border: none;
+}
+
+.label{
+    display: block;
+    margin-top: 15px;
+    margin-bottom: 8px;
+    color: #00ccff;
+    font-size: 18px;
+}
+
+.divform input,
+.divform textarea,
+.divform select{
+    width: 100%;
+    padding: 12px;
+    border-radius: 8px;
+    border: 1px solid #00ccff;
+    background: #11193d;
+    color: white;
+    font-size: 15px;
+}
+
+.divform input:focus,
+.divform textarea:focus,
+.divform select:focus{
+    outline: none;
+    box-shadow: 0 0 10px #00ccff;
+}
+
+.radio{
+    width: auto !important;
+    margin-top: 15px;
+    margin-right: 5px;
+}
+
+.label-radio{
+    color: white;
+    margin-right: 20px;
+}
+
+.minhaTextArea{
+    resize: none;
+}
+
+.botoes{
+    margin-top: 25px;
+    display: flex;
+    gap: 15px;
+}
+
+.botoes input{
+    background: #00ccff;
+    color: black;
+    border: none;
+    cursor: pointer;
+    transition: 0.3s;
+    font-weight: bold;
+}
+
+.botoes input:hover{
+    background: white;
+    transform: scale(1.03);
+}

@@ -1,0 +1,56 @@
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600;700&family=Roboto:wght@300;400;500&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background: linear-gradient(to bottom, #02030f, #0a0f2c, #11193d);
+    color: white;
+    font-family: 'Roboto', sans-serif;
+}
+
+.cabecalho{
+    width: 100%;
+    background: rgba(0,0,0,0.8);
+    border-bottom: 2px solid #1e90ff;
+    padding: 15px 0;
+}
+
+.caixa{
+    width: 940px;
+    margin: auto;
+    position: relative;
+}
+
+.logo img{
+    width: 180px;
+}
+
+.hmenu{
+    position: absolute;
+    top: 50%;
+    right: 0;
+    transform: translateY(-50%);
+}
+
+.hmenu ul li{
+    display: inline-block;
+    margin-left: 20px;
+}
+
+.hmenu ul li a{
+    text-decoration: none;
+    color: #ffffff;
+    font-family: 'Orbitron', sans-serif;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.hmenu ul li a:hover{
+    color: #00ccff;
+    border-bottom: 2px solid #00ccff;
+    padding-bottom: 4px;
+}

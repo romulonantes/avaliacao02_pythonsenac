@@ -1,0 +1,128 @@
+.conteudo-principal,
+.rodape{
+    width: 940px;
+    margin: auto;
+}
+
+.titulo-principal{
+    text-align: center;
+    margin: 40px 0;
+}
+
+.titulo-principal h2{
+    font-family: 'Orbitron', sans-serif;
+    font-size: 40px;
+    color: #00ccff;
+    border-bottom: 2px solid #00ccff;
+    display: inline-block;
+    padding-bottom: 10px;
+}
+
+.conteudo-secao{
+    background: rgba(255,255,255,0.05);
+    padding: 25px;
+    margin-bottom: 30px;
+    border-radius: 12px;
+    box-shadow: 0 0 15px rgba(0,204,255,0.2);
+}
+
+.cabecalho-secao{
+    color: #00ccff;
+    font-size: 26px;
+    margin-bottom: 15px;
+    font-family: 'Orbitron', sans-serif;
+}
+
+.conteudo-secao p{
+    line-height: 1.8;
+    text-align: justify;
+    margin-bottom: 12px;
+}
+
+.titulo-curiosidade{
+    color: #ffd700;
+    font-weight: bold;
+}
+
+.sobre-sistema-solar{
+    background: rgba(255,255,255,0.05);
+    padding: 25px;
+    border-radius: 12px;
+    margin-bottom: 35px;
+}
+
+.sobre-sistema-solar h3{
+    color: #00ccff;
+    margin-bottom: 15px;
+    font-size: 28px;
+    font-family: 'Orbitron', sans-serif;
+}
+
+.sobre-sistema-solar p{
+    line-height: 1.8;
+}
+
+/* GALERIA DE FOTOS */
+
+.galeria-fotos{
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+    margin-bottom: 40px;
+}
+
+.card-galeria{
+    background: rgba(255,255,255,0.05);
+    padding: 25px;
+    border-radius: 15px;
+    border: 1px solid #00ccff;
+    box-shadow: 0 0 15px rgba(0,204,255,0.2);
+    text-align: center;
+}
+
+.card-galeria img{
+    width: 100%;
+    max-width: 850px;
+    height: auto;
+    border-radius: 12px;
+    border: 2px solid #00ccff;
+    margin-bottom: 20px;
+}
+
+.card-galeria h3{
+    color: #00ccff;
+    font-size: 28px;
+    margin-bottom: 15px;
+    font-family: 'Orbitron', sans-serif;
+}
+
+.card-galeria p{
+    line-height: 1.8;
+    text-align: justify;
+}
+
+/* RODAPÉ */
+
+.rodape{
+    margin-top: 50px;
+    background: rgba(0,0,0,0.8);
+    padding: 20px;
+    border-top: 2px solid #00ccff;
+}
+
+.rodape h3,
+.rodape h4{
+    text-align: center;
+    color: #00ccff;
+    margin-bottom: 10px;
+    font-family: 'Orbitron', sans-serif;
+}
+
+.rodape ul{
+    list-style: none;
+    text-align: center;
+}
+
+.rodape li{
+    margin-bottom: 8px;
+}
